@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join the Moonlight Anime Studio community forum.">
+  <meta name="theme-color" content="#0b0712"><title>Community Forum | Moonlight Anime Studio</title>
+  <link rel="stylesheet" href="forum.css"><script src="forum.js" defer></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">☾ Moonlight Anime Studio</a><nav><a href="index.html">Home</a><a href="#categories">Categories</a><a href="#discussions">Discussions</a></nav></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow">THE MOONLIGHT COMMUNITY</p><h1>Gather beneath the moon.</h1><p>Talk about characters, artwork, wallpapers and all things gothic anime.</p></section>
+<section class="account-panel"><div><h2>Join the conversation</h2><p id="account-status">Sign in or create an account to publish discussions.</p></div><div class="account-actions"><button id="show-login" class="button secondary">Log in</button><button id="show-register" class="button">Create account</button><button id="logout" class="button secondary hidden">Log out</button></div></section>
+<section id="auth-panel" class="panel hidden"><h2 id="auth-title">Create your account</h2><form id="auth-form"><label>Username<input id="auth-username" minlength="3" maxlength="24" autocomplete="username" required></label><label>Email<input id="auth-email" type="email" autocomplete="email" required></label><label>Password<input id="auth-password" type="password" minlength="10" autocomplete="new-password" required></label><button class="button" type="submit">Continue</button><p class="notice" id="auth-message" role="status"></p></form></section>
+<section id="categories"><h2 class="section-title">Discussion halls</h2><div class="category-grid">
+<article class="category"><span>🌙</span><h3>Studio News</h3><p>Announcements and updates from the studio.</p></article>
+<article class="category"><span>🦇</span><h3>Character Lounge</h3><p>Midnight, Vesper, Nocturne and the others.</p></article>
+<article class="category"><span>🎨</span><h3>Art &amp; Wallpapers</h3><p>Share artwork, ideas and desktop themes.</p></article>
+<article class="category"><span>🕯️</span><h3>General Chat</h3><p>Meet other members of the community.</p></article></div></section>
+<section id="discussions"><div class="discussion-heading"><h2 class="section-title">Recent discussions</h2><button id="new-post" class="button" disabled>＋ New discussion</button></div>
+<form id="post-form" class="panel hidden"><label>Discussion title<input id="post-title" maxlength="120" required></label><label>Category<select id="post-category"><option>Studio News</option><option>Character Lounge</option><option>Art &amp; Wallpapers</option><option>General Chat</option></select></label><label>Your message<textarea id="post-body" rows="5" maxlength="5000" required></textarea></label><button class="button" type="submit">Publish discussion</button><p class="notice" id="post-message" role="status"></p></form>
+<div id="post-list" class="post-list"><p class="empty">Loading discussions…</p></div></section>
+<p class="footer-note">Be respectful. Do not post private information, harassment, spam or content you do not have permission to share.</p>
+</main></body></html>
