@@ -3,28 +3,31 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moonlight Anime Studio</title>
 <style>
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;background:#0b0712;color:#f5eaff;font-family:Arial,sans-serif}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#140d20;border-bottom:1px solid #53336b}
-header h2{color:#d9a8ff;margin:0}
-nav a{color:#eee;text-decoration:none;margin-left:18px}
-.hero{text-align:center;padding:95px 20px;background:radial-gradient(circle at center,#48245f,#160d23 55%,#0b0712)}
-.hero h1{font-size:clamp(38px,7vw,68px);margin:0 0 18px;color:#e4c2ff}
-.hero p{color:#d1bddc;font-size:18px}
-.btn{display:inline-block;margin-top:20px;padding:13px 25px;background:#9a58bd;color:white;text-decoration:none;border-radius:25px}
-section{padding:65px 8%}
-h2.section-title{text-align:center;color:#d9a8ff;font-size:32px;margin-bottom:35px}
-.characters{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
-.character{min-height:250px;padding:25px;border:1px solid #56356c;border-radius:15px;background:linear-gradient(145deg,#382047,#160f20);display:flex;flex-direction:column;justify-content:flex-end}
-.character h3{font-size:25px;color:#edcfff;margin:0 0 8px}
-.character p{color:#d3c1dc;margin:0}
+header{padding:22px 6%;background:#140d20;text-align:center;border-bottom:1px solid #53336b}
+header h2{color:#d9a8ff}
+nav a{color:white;text-decoration:none;margin:0 10px}
+.hero{text-align:center;padding:85px 15px;background:radial-gradient(circle,#48245f,#0b0712)}
+.hero h1{font-size:clamp(36px,7vw,65px);color:#e4c2ff}
+.hero p{color:#d1bddc}
+.btn{display:inline-block;padding:13px 25px;background:#9a58bd;color:white;text-decoration:none;border-radius:25px;margin-top:15px}
+section{padding:55px 7%}
+.section-title{text-align:center;color:#d9a8ff;font-size:30px;margin-bottom:35px}
+.characters{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.character{overflow:hidden;border:1px solid #56356c;border-radius:15px;background:#20132b}
+.character img{width:100%;height:320px;object-fit:cover;object-position:top;display:block}
+.character-copy{padding:18px}
+.character h3{color:#edcfff;font-size:24px;margin:0 0 8px}
+.character p{color:#d3c1dc;line-height:1.5}
+.pending{height:320px;display:grid;place-items:center;color:#d9a8ff;background:#382047}
 .about{text-align:center;max-width:800px;margin:auto;line-height:1.8;color:#d8c9e2}
-footer{text-align:center;padding:30px;background:#140d20;color:#bca9c9}
-a:hover{color:#e6baff}
-@media(max-width:600px){header{flex-direction:column;gap:15px}nav a{margin:0 7px}}
+footer{text-align:center;padding:25px;background:#140d20;color:#bca9c9}
+@media(max-width:600px){nav a{display:inline-block;margin:6px}}
 </style>
 </head>
 <body>
@@ -40,20 +43,63 @@ a:hover{color:#e6baff}
 
 <main>
 <section class="hero" id="home">
-<h1>Art Born From Shadow & Starlight</h1>
-<p>Enter a gothic anime world of original characters, dark fantasy and digital wallpapers.</p>
+<h1>Art Born From Shadow &amp; Starlight</h1>
+<p>Original gothic anime characters, dark fantasy and digital wallpapers.</p>
 <a class="btn" href="#characters">Meet the Characters</a>
 </section>
 
 <section id="characters">
 <h2 class="section-title">Our Characters</h2>
 <div class="characters">
-<div class="character"><h3>Midnight</h3><p>Sweet, affectionate and mysterious. Crimson eyes shine through the darkness.</p></div>
-<div class="character"><h3>Vesper</h3><p>A royal presence wrapped in gothic elegance.</p></div>
-<div class="character"><h3>Nocturne</h3><p>A mysterious soul from the shadows of the night.</p></div>
-<div class="character"><h3>Seraphina</h3><p>Cyber gothic style, white hair and brilliant blue eyes.</p></div>
-<div class="character"><h3>Celestia</h3><p>A celestial spirit with a world of imagination.</p></div>
-<div class="character"><h3>Lunara</h3><p>A moonlit character with an enchanting presence.</p></div>
+
+<article class="character">
+<img src="images/midnight.png" alt="Midnight artwork">
+<div class="character-copy">
+<h3>Midnight</h3>
+<p>Sweet and affectionate, with mysterious crimson eyes.</p>
+</div>
+</article>
+
+<article class="character">
+<img src="images/vesper.png" alt="Vesper artwork">
+<div class="character-copy">
+<h3>Vesper</h3>
+<p>A royal presence wrapped in gothic elegance.</p>
+</div>
+</article>
+
+<article class="character">
+<img src="images/nocturne.png" alt="Nocturne artwork">
+<div class="character-copy">
+<h3>Nocturne</h3>
+<p>A mysterious soul from the shadows of the night.</p>
+</div>
+</article>
+
+<article class="character">
+<img src="images/seraphina.png" alt="Seraphina artwork">
+<div class="character-copy">
+<h3>Seraphina</h3>
+<p>Cyber gothic style, white hair and brilliant blue eyes.</p>
+</div>
+</article>
+
+<article class="character">
+<img src="images/celestia.png" alt="Celestia artwork">
+<div class="character-copy">
+<h3>Celestia</h3>
+<p>A celestial spirit with a world of imagination.</p>
+</div>
+</article>
+
+<article class="character">
+<div class="pending">☾ Artwork coming soon ☽</div>
+<div class="character-copy">
+<h3>Lunara</h3>
+<p>A moonlit character with an enchanting presence.</p>
+</div>
+</article>
+
 </div>
 </section>
 
@@ -64,8 +110,8 @@ a:hover{color:#e6baff}
 
 <section id="shop" style="text-align:center">
 <h2 class="section-title">Explore the Collection</h2>
-<p>Discover downloadable wallpapers and digital art from Moonlight Anime Studio.</p>
-<a class="btn" href="https://payhip.com/" target="_blank" rel="noopener">Visit Our Shop</a>
+<p>Discover downloadable wallpapers and digital art.</p>
+<a class="btn" href="https://payhip.com/" target="_blank">Visit Our Shop</a>
 </section>
 </main>
 
@@ -77,4 +123,3 @@ document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
-
